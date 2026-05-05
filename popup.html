@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Article Reader</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+
+    <div class="header">
+      <span class="logo">📖</span>
+      <h1>Article Reader</h1>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="voice-section">
+      <label for="voiceSelect">Voice</label>
+      <select id="voiceSelect">
+        <option value="">System Default</option>
+      </select>
+    </div>
+
+    <div class="status-bar" id="statusBar">
+      <span class="status-dot" id="statusDot"></span>
+      <span class="status-text" id="statusText">Ready</span>
+    </div>
+
+    <div class="controls">
+      <button class="btn btn-primary" id="readBtn">
+        <span class="btn-icon">▶</span>
+        Read Article
+      </button>
+
+      <div class="btn-row" id="playbackControls" style="display:none">
+        <button class="btn btn-secondary" id="pauseBtn">
+          <span class="btn-icon" id="pauseIcon">⏸</span>
+          <span id="pauseLabel">Pause</span>
+        </button>
+        <button class="btn btn-danger" id="stopBtn">
+          <span class="btn-icon">⏹</span>
+          Stop
+        </button>
+      </div>
+    </div>
+
+    <div class="error-msg" id="errorMsg"></div>
+
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
